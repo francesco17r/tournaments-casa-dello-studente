@@ -4,7 +4,7 @@
   var T = root.Tornei;
 
   var META = {
-    biliardino: { nome: 'Table football', colore: 'var(--biliardino)', formula: '2 vs 2', unita: 'games', descr: 'Teams of two. A match is best of 3 games, each game to 10 goals' },
+    biliardino: { nome: 'Table football', colore: 'var(--biliardino)', formula: '2 vs 2', unita: 'games', descr: 'Teams of two. A match is best of 3 games, each game to 8 goals' },
     pingpong: { nome: 'Ping pong', colore: 'var(--pingpong)', formula: '1 vs 1', unita: 'sets', descr: 'Singles. A match is best of 3 sets, each set to 21' },
     scacchi: { nome: 'Chess', colore: 'var(--scacchi)', formula: '1 vs 1', unita: 'points', descr: 'Singles. A match is two games, one with white and one with black, 10 minutes + 1 second per move' }
   };
@@ -242,7 +242,7 @@
     if (gioco === 'scacchi') {
       righe.push('A match is two games, one with white and one with black. Each game: a win is worth 1 point, a draw ½, a loss 0. So a match is worth 0 to 2 points.');
     } else {
-      righe.push('A match is best of 3 ' + (gioco === 'biliardino' ? 'games (each to 10 goals)' : 'sets (each to 21 points)') + '. A win is worth 1 point, a loss 0.');
+      righe.push('A match is best of 3 ' + (gioco === 'biliardino' ? 'games (each to 8 goals)' : 'sets (each to 21 points)') + '. A win is worth 1 point, a loss 0.');
     }
     if (f === 'campionato') righe.push('The top ' + q + ' go through to the knockout stage.');
     else if (f === 'gironi') righe.push('The top ' + q + ' of each group go through to the knockout stage.');
