@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-02T11:28:10.050Z",
+  "aggiornato": "2026-12-02T12:21:23.902Z",
   "linkIscrizioni": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=K3EXCvNtXUKAjjCd8ope63cGdEtNxKZCnbk3gRao-mRUMloyRUhGWDNINkJJWU9HQlI2Sk80RlkxNS4u",
   "contatto": "Francesco Ram (residents' representative)",
   "calendario": {
@@ -815,8 +815,10 @@
               "id": "C1",
               "a": "e11",
               "b": "e7",
-              "ra": null,
-              "rb": null
+              "ra": 1,
+              "rb": 1,
+              "l1": "1-0",
+              "l2": "0-1"
             },
             {
               "id": "C2",
