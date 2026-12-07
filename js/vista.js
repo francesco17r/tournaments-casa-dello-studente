@@ -104,7 +104,8 @@
       h += '<li><span class="a ' + ca + '">' + esc(n[m.a]) + '</span>' +
         (fatta ? '<span class="score">' + fmtRis(gioco, m.ra) + ':' + fmtRis(gioco, m.rb) + '</span>'
           : '<span class="score pending" title="Not played yet">-:-</span>') +
-        '<span class="' + cb + '">' + esc(n[m.b]) + '</span></li>';
+        '<span class="' + cb + '">' + esc(n[m.b]) + '</span>' +
+        (m.nota ? '<span class="muted" style="grid-column:1/-1;text-align:center;font-size:.8rem">' + esc(m.nota) + '</span>' : '') + '</li>';
     });
     return h + '</ul>';
   }
