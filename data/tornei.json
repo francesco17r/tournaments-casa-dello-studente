@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-08T16:41:09Z",
+  "aggiornato": "2026-12-08T16:44:55.536Z",
   "linkIscrizioni": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=K3EXCvNtXUKAjjCd8ope63cGdEtNxKZCnbk3gRao-mRUMloyRUhGWDNINkJJWU9HQlI2Sk80RlkxNS4u",
   "contatto": "Francesco Ram (residents' representative)",
   "calendario": {
@@ -168,7 +168,7 @@
       "formatoUsato": "campionato"
     },
     "pingpong": {
-      "fase": "gironi",
+      "fase": "eliminazione",
       "formato": "gironi",
       "iscritti": [
         {
@@ -582,10 +582,34 @@
           ]
         }
       ],
-      "eliminazione": null,
+      "eliminazione": {
+        "primoTurno": [
+          [
+            "e10",
+            "e1"
+          ],
+          [
+            "e11",
+            "e3"
+          ],
+          [
+            "e7",
+            "e18"
+          ],
+          [
+            "e14",
+            "e2"
+          ]
+        ],
+        "risultati": {}
+      },
       "scadenze": {
         "gironi": "2026-12-07",
-        "eliminazione": []
+        "eliminazione": [
+          "2026-12-11",
+          "2026-12-16",
+          "2026-12-20"
+        ]
       },
       "numeroIscritti": 20,
       "numGironi": 4,
@@ -593,7 +617,7 @@
       "formatoUsato": "gironi"
     },
     "scacchi": {
-      "fase": "gironi",
+      "fase": "eliminazione",
       "formato": "gironi",
       "iscritti": [
         {
@@ -957,10 +981,34 @@
           ]
         }
       ],
-      "eliminazione": null,
+      "eliminazione": {
+        "primoTurno": [
+          [
+            "e8",
+            "e9"
+          ],
+          [
+            "e7",
+            "e17"
+          ],
+          [
+            "e12",
+            "e18"
+          ],
+          [
+            "e2",
+            "e11"
+          ]
+        ],
+        "risultati": {}
+      },
       "scadenze": {
         "gironi": "2026-12-07",
-        "eliminazione": []
+        "eliminazione": [
+          "2026-12-11",
+          "2026-12-16",
+          "2026-12-20"
+        ]
       },
       "numeroIscritti": 18,
       "formatoUsato": "gironi",
