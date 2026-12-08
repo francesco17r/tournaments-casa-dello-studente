@@ -135,7 +135,7 @@
     var h = '<div class="bracket">';
     turni.forEach(function (t, ti) {
       h += '<div class="col"><div class="colhead"><h3>' + esc(t.nome) + '</h3>' +
-        (scad[ti] ? '<span class="muted mono" style="font-size:.8rem">by ' + T.dataBreve(scad[ti]) + '</span>' : '') + '</div>';
+        (scad[ti] ? '<span class="muted mono" style="font-size:.8rem">by ' + T.dataBreve(scad[ti]) + '</span>' : '') + '</div><div class="round">';
       t.partite.forEach(function (m) {
         if (ti === 0 && m.bye) {
           h += '<div class="bm bye"><div class="side"><span>' + esc(n[m.vincitore] || '') + '</span><span class="muted">bye</span></div></div>';
@@ -143,7 +143,7 @@
         }
         h += '<div class="bm">' + lato(m, 'a', ti) + lato(m, 'b', ti) + '</div>';
       });
-      h += '</div>';
+      h += '</div></div>';
     });
     return h + '</div>';
 
@@ -271,8 +271,9 @@
     var cal = (dati && dati.calendario) || {};
     var nt = T.turniEliminazione(el).length;
     var scad = cal.finali ? T.scadenzeEliminazione((g.scadenze && g.scadenze.gironi) || cal.fineGironi, cal.finali, nt) : [];
-    return '<section class="stack"><div class="stack" style="gap:4px"><h3>Knockout stage (preview)</h3>' +
-      '<p class="muted">This is how the bracket will look. The names are filled in when the group stage ends.</p></div>' +
+    return '<section class="knockout"><h3>Knockout stage (preview)</h3>' +
+      '<p class="muted">This is how the bracket will look. The names are filled in when the group stage ends.</p>' +
+      '<p class="muted swipe-hint">Swipe sideways to see the next rounds →</p>' +
       '<div class="preview">' + tabelloneHtml(gioco, { eliminazione: el, scadenze: { eliminazione: scad } }, etichette) + '</div></section>';
   }
 
@@ -314,7 +315,8 @@
     }
 
     if (g.fase === 'eliminazione' && g.eliminazione) {
-      h += '<section class="stack"><h3>Knockout</h3><p class="muted">Each match can be played as soon as both opponents are known, before the round deadline.</p>' + tabelloneHtml(gioco, g, n) + '</section>';
+      h += '<section class="knockout"><h3>Knockout stage</h3><p class="muted">Each match can be played as soon as both opponents are known, before the round deadline.</p>' +
+        '<p class="muted swipe-hint">Swipe sideways to see the next rounds →</p>' + tabelloneHtml(gioco, g, n) + '</section>';
       h += '<details><summary>Group stage results</summary><div style="margin-top:12px">' + gironiHtml(gioco, g, n) + '</div></details>';
     } else if (g.gironi && g.gironi.length) {
       var unico = g.gironi.length === 1;
