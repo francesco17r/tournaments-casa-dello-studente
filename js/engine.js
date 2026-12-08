@@ -141,6 +141,10 @@
       if (b.punti !== a.punti) return b.punti - a.punti;
       var pari = lista.filter(function (x) { return x.punti === a.punti; });
       if (pari.length === 2) {
+        var sp = girone.spareggio;
+        if (sp && giocata(sp) && ((sp.a === a.id && sp.b === b.id) || (sp.a === b.id && sp.b === a.id)) && Number(sp.ra) !== Number(sp.rb)) {
+          return sp.a === a.id ? Number(sp.rb) - Number(sp.ra) : Number(sp.ra) - Number(sp.rb);
+        }
         var sd = scontroDiretto(a, b);
         if (sd !== 0) return sd;
       }

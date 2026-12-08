@@ -121,6 +121,7 @@
         '<span class="chip' + (mancano ? '' : ' ok') + '">' + (mancano ? mancano + ' to play' : 'Complete') + '</span></div>' +
         tabellaClassifica(gioco, gr, n, qual) +
         listaPartite(gioco, gr.partite, n, g.scadenze && g.scadenze.gironi) +
+        (gr.spareggio ? '<p class="muted" style="font-size:.85rem;margin:0">Playoff for the tie: ' + esc(n[gr.spareggio.a]) + ' ' + esc(gr.spareggio.ra) + ' – ' + esc(gr.spareggio.rb) + ' ' + esc(n[gr.spareggio.b]) + '</p>' : '') +
         (gr.bye && gr.bye.length ? '<p class="muted" style="font-size:.85rem;margin:0">Bye: ' + gr.bye.map(function (id) { return esc(n[id]); }).join(', ') +
           ' (counts as a match won' + (gioco === 'scacchi' ? ', 2 points' : '') + ')</p>' : '') +
         '</section>';
