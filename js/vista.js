@@ -248,7 +248,7 @@
     }
     if (f === 'campionato') righe.push('The top ' + q + ' go through to the knockout stage.');
     else if (f === 'gironi') righe.push('The top ' + q + ' of each group go through to the knockout stage.');
-    if (gioco === 'scacchi' && f !== 'girone-unico') righe.push('In the knockout stage, if the two games end level, a tiebreak game decides who goes through.');
+    if (gioco === 'scacchi' && f !== 'girone-unico') righe.push('In the knockout stage a match is two games at 10 minutes + 3 seconds. If it is level, two more games at 5 minutes + 2 seconds are played, and so on, two at a time, until someone wins.');
     return '<div class="card stack"><h3>How this tournament works</h3><ul style="margin:0;padding-left:1.1rem;display:flex;flex-direction:column;gap:4px">' +
       righe.map(function (r) { return '<li>' + esc(r) + '</li>'; }).join('') + '</ul></div>';
   }
