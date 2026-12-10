@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-10T16:24:47Z",
+  "aggiornato": "2026-12-10T16:28:41.424Z",
   "linkIscrizioni": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=K3EXCvNtXUKAjjCd8ope63cGdEtNxKZCnbk3gRao-mRUMloyRUhGWDNINkJJWU9HQlI2Sk80RlkxNS4u",
   "contatto": "Francesco Ram (residents' representative)",
   "calendario": {
@@ -11,7 +11,7 @@
   },
   "giochi": {
     "biliardino": {
-      "fase": "gironi",
+      "fase": "eliminazione",
       "formato": "campionato",
       "iscritti": [
         {
@@ -157,10 +157,25 @@
           ]
         }
       ],
-      "eliminazione": null,
+      "eliminazione": {
+        "primoTurno": [
+          [
+            "e5",
+            "e1"
+          ],
+          [
+            "e3",
+            "e6"
+          ]
+        ],
+        "risultati": {}
+      },
       "scadenze": {
         "gironi": "2026-12-09",
-        "eliminazione": []
+        "eliminazione": [
+          "2026-12-15",
+          "2026-12-20"
+        ]
       },
       "numeroIscritti": 7,
       "avversari": 4,
